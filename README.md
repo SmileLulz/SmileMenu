@@ -11,7 +11,10 @@
 <br></br>
 
 > [!NOTE]
-> This project was meant to be a personal project, but I'm feeling happy to share it with others. Therefore, I am not accepting contributions. Thank you. Hope you like this simple utility :)
+> This project was meant to be a personal project, but I feel happy to share my creations with others. But I'm not taking PRs. Hope you like this simple utility :)
+
+> [!WARNING]
+> SmileMenu is no longer maintained. I've switched to Noctalia Shell, so I'm not maintaining it anymore.
 
 <br></br>
 
